@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Iswarya Manikandan — Java Developer & Full-Stack Enthusiast building secure and responsive web applications with Java, MySQL, and modern web technologies."
+  />
+  <title>Iswarya Manikandan | Java &amp; Full-Stack Developer</title>
+
+  <!-- Clean Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Iswarya Manikandan home">
+        Iswarya<span class="brand-dot">.</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content fade-in">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Software Developer Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">Iswarya Manikandan</h1>
+          <p class="hero-role">Java Developer | Full-Stack Enthusiast</p>
+          <p class="hero-intro">
+            Passionate Java Developer with hands-on experience in full-stack development using Java and MySQL, building secure and responsive web applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+
+            <div class="hero-socials" aria-label="Social links">
+              <a
+                href="https://github.com/Iswarya-Manikandhan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/iswarya-manikandhan-84619526a"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon-btn"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">Career Objective</h2>
+        </div>
+
+        <div class="card about-card fade-in">
+          <div class="about-top">
+            <span class="location-badge">
+              <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Anaikkarai, Tamil Nadu, India
+            </span>
+          </div>
+          <p class="about-text">
+            Passionate Java Developer with hands-on experience in full-stack development using Java and MySQL. Proven ability to build secure and responsive applications through academic and internship projects. Strong team collaborator with a growth mindset, eager to apply software engineering skills in real-world environments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Technical &amp; Interpersonal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card fade-in">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <h3 class="skill-category">Programming &amp; Core</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill">Java</span>
+              <span class="pill">DSA</span>
+              <span class="pill">OOPS Concepts</span>
+            </div>
+          </article>
+
+          <article class="card skill-card fade-in">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h3 class="skill-category">Web Technologies</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card skill-card fade-in">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <h3 class="skill-category">Database</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill">MySQL</span>
+            </div>
+          </article>
+
+          <article class="card skill-card fade-in">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </span>
+              <h3 class="skill-category">Tools &amp; IDEs</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill">VS Code</span>
+              <span class="pill">Eclipse IDE</span>
+              <span class="pill">XAMPP</span>
+              <span class="pill">MySQL Workbench</span>
+              <span class="pill">Git</span>
+              <span class="pill">MS Office (Word, Excel, PowerPoint)</span>
+            </div>
+          </article>
+
+          <article class="card skill-card skill-card-wide fade-in">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <h3 class="skill-category">Soft Skills</h3>
+            </div>
+            <div class="pill-group">
+              <span class="pill">Teamwork</span>
+              <span class="pill">Problem Solving</span>
+              <span class="pill">Debugging</span>
+              <span class="pill">Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Work History</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item fade-in">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Trainee — SSRTIC</h3>
+                  <p class="timeline-location">Papanasam, India</p>
+                </div>
+                <span class="date-badge">Dec 2024 – Jun 2025</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Built web pages and connected them to the backend using Java and MySQL.</li>
+                <li>Created and tested REST APIs for efficient data handling.</li>
+                <li>Improved backend performance by writing clean, optimized SQL queries.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item fade-in">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-role">Frontend Intern — TIM Innovation Lab</h3>
+                  <p class="timeline-location">Remote</p>
+                </div>
+                <span class="date-badge">May 2024 – Jul 2024</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Built responsive web applications using HTML, CSS, and JavaScript.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card fade-in">
+            <div class="project-top">
+              <span class="date-badge">Mar 2025 – May 2025</span>
+              <h3 class="project-title">Hotel Reservation System</h3>
+            </div>
+
+            <div class="tech-stack" aria-label="Tech Stack">
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">JDBC</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+
+            <ul class="bullet-list project-bullets">
+              <li>Developed and maintained Manager and Payment modules using Java and JDBC.</li>
+              <li>Implemented secure CRUD operations in MySQL with a focus on code reusability.</li>
+              <li>Designed a reusable <code>DBConnectionManager</code> for efficient database access, contributing to 30% of the system's backend functionality.</li>
+            </ul>
+          </article>
+
+          <article class="card project-card fade-in">
+            <div class="project-top">
+              <span class="date-badge">Jan 2025 – May 2025</span>
+              <h3 class="project-title">Enhanced Data Security using Video Steganography</h3>
+            </div>
+
+            <div class="tech-stack" aria-label="Tech Stack">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Flask</span>
+              <span class="tech-badge">ECC + LSB</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+
+            <ul class="bullet-list project-bullets">
+              <li>Built a secure video steganography system for concealed communication using ECC + LSB, with Python and Flask for frame extraction and data hiding.</li>
+              <li>Secured key exchange and user authentication via key pairs, achieving an 80% improvement in security over conventional methods.</li>
+              <li>Managed data and keys using MySQL, ensuring Confidentiality, Integrity, and Availability (CIA).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Awards & Certifications Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Academic &amp; Recognition</span>
+          <h2 class="section-title">Education, Awards &amp; Certifications</h2>
+        </div>
+
+        <div class="edu-layout">
+          <div class="edu-column">
+            <h3 class="subsection-title fade-in">Education</h3>
+            <div class="stack-list">
+              <article class="card edu-card fade-in">
+                <div class="edu-head">
+                  <h4 class="edu-degree">B.E. Computer Science and Engineering</h4>
+                  <span class="date-badge">2021 – 2025</span>
+                </div>
+                <p class="edu-school">Arasu Engineering College, Kumbakonam</p>
+                <p class="edu-meta">CGPA: <strong>8.2</strong></p>
+              </article>
+
+              <article class="card edu-card fade-in">
+                <div class="edu-head">
+                  <h4 class="edu-degree">HSC</h4>
+                  <span class="date-badge">2020 – 2021</span>
+                </div>
+                <p class="edu-school">Sri Kumaraguruparar Matric Hr Sec School, Thiruppanandal</p>
+                <p class="edu-meta">Percentage: <strong>85%</strong></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="edu-column">
+            <h3 class="subsection-title fade-in">Awards &amp; Certifications</h3>
+            <div class="stack-list">
+              <article class="card recognition-card fade-in">
+                <div class="recognition-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="recognition-label">Award</span>
+                  <p class="recognition-text">
+                    2nd Best Paper Award at Advanced Optimization and Application Conference (AOTA-2023) for <em>"IOT Integrated Augmented Virtual Eye (AVE) for Visually Impaired"</em>.
+                  </p>
+                </div>
+              </article>
+
+              <article class="card recognition-card fade-in">
+                <div class="recognition-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="recognition-label">Certification</span>
+                  <p class="recognition-text">
+                    Certification in PALS-Percan+ Capture the Flag (CTF) by Edith Cowan University.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-kicker">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="card contact-card fade-in">
+          <div class="contact-intro">
+            <h3 class="contact-heading">Let's Connect</h3>
+            <p class="contact-subtext">
+              Feel free to reach out for software development roles, full-stack opportunities, or technical collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <a href="mailto:iswaryamanikandhan@gmail.com" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <span class="contact-details">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">iswaryamanikandhan@gmail.com</span>
+              </span>
+            </a>
+
+            <a href="tel:7904441688" class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span class="contact-details">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">7904441688</span>
+              </span>
+            </a>
+
+            <div class="contact-item contact-item-static">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span class="contact-details">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Anaikkarai</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a
+              href="https://github.com/Iswarya-Manikandhan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/iswarya-manikandhan-84619526a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Iswarya Manikandan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
